@@ -1,0 +1,26 @@
+[
+  {
+    "_id": { "$oid": "000000000000000000000011" },
+    "name": "Carregador 1",
+    "status": "Available",
+    "isActive": true
+  },
+  {
+    "_id": { "$oid": "000000000000000000000012" },
+    "name": "Carregador 2",
+    "status": "Available",
+    "isActive": true
+  },
+  {
+    "_id": { "$oid": "000000000000000000000013" },
+    "name": "Carregador 3",
+    "status": "Maintenance",
+    "isActive": true
+  },
+  {
+    "_id": { "$oid": "000000000000000000000014" },
+    "name": "Carregador 4",
+    "status": "Broken",
+    "isActive": false
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "_id": { "$oid": "000000000000000000000001" },
+    "firstName": "Admin",
+    "lastName": "AulaCarrega",
+    "email": "admin@aulacarrega.cat",
+    "course": "Administració",
+    "estudis": "Centre",
+    "nia": "ADMIN001",
+    "car": "0000AAA",
+    "password": "$2a$10$NJGCWqAvzcI0x4Ou/8rhae35A5r4ckL7OUfkJ8tqDcaetrpvBVBNC",
+    "role": "Admin",
+    "isActive": true,
+    "penalties": 0,
+    "total_hours": 0
+  },
+  {
+    "_id": { "$oid": "000000000000000000000002" },
+    "firstName": "Demo",
+    "lastName": "Client",
+    "email": "demo@aulacarrega.cat",
+    "course": "Administració",
+    "estudis": "Informàtica",
+    "nia": "DEMO001",
+    "car": "000DEM",
+    "password": "$2a$10$PAmGhhcqbm72qhuB./19uOSiIMkZd6dFi3UqaTgnhnGzngScvldMG",
+    "role": "User",
+    "isActive": true,
+    "penalties": 0,
+    "total_hours": 1
+  }
+]

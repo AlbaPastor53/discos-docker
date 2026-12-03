@@ -1,0 +1,29 @@
+[
+  {
+    "_id": { "$oid": "000000000000000000000031" },
+    "user_id": { "$oid": "000000000000000000000002" },
+    "week": [
+      {
+        "day": "Dilluns",
+        "enabled": true,
+        "blocks": [
+          { "start": "08:00", "end": "09:00", "type": "Class" },
+          { "start": "09:00", "end": "09:30", "type": "Break" },
+          { "start": "09:30", "end": "10:30", "type": "Class" }
+        ]
+      },
+      {
+        "day": "Dimarts",
+        "enabled": true,
+        "blocks": [
+          { "start": "10:00", "end": "11:00", "type": "Class" }
+        ]
+      },
+      {
+        "day": "Dimecres",
+        "enabled": false,
+        "blocks": []
+      }
+    ]
+  }
+]

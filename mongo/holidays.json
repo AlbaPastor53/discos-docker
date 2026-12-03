@@ -1,0 +1,26 @@
+[
+  {
+    "_id": { "$oid": "000000000000000000000021" },
+    "name": "Nadal",
+    "type": "Vacation",
+    "start_date": { "$date": "2026-12-21T00:00:00.000Z" },
+    "end_date": { "$date": "2027-01-06T00:00:00.000Z" },
+    "description": "Període de vacances de Nadal"
+  },
+  {
+    "_id": { "$oid": "000000000000000000000022" },
+    "name": "Setmana Santa",
+    "type": "Vacation",
+    "start_date": { "$date": "2027-03-29T00:00:00.000Z" },
+    "end_date": { "$date": "2027-04-02T00:00:00.000Z" },
+    "description": "Període de vacances de Setmana Santa"
+  },
+  {
+    "_id": { "$oid": "000000000000000000000023" },
+    "name": "Diada de Catalunya",
+    "type": "Holiday",
+    "start_date": { "$date": "2026-09-11T00:00:00.000Z" },
+    "end_date": { "$date": "2026-09-11T00:00:00.000Z" },
+    "description": "Festiu nacional"
+  }
+]

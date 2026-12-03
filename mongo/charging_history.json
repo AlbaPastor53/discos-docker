@@ -1,0 +1,14 @@
+[
+  {
+    "_id": { "$oid": "000000000000000000000033" },
+    "user": { "$oid": "000000000000000000000002" },
+    "charging_schedule": { "$oid": "000000000000000000000032" },
+    "charger": { "$oid": "000000000000000000000011" },
+    "date": { "$date": "2026-12-10T09:00:00.000Z" },
+    "action": "Completed",
+    "assigned_hours": 1,
+    "actual_hours": 1,
+    "connection_time": { "$date": "2026-12-10T09:02:00.000Z" },
+    "disconnection_time": { "$date": "2026-12-10T10:01:00.000Z" }
+  }
+]
